@@ -44,7 +44,8 @@ import {
   HarmBlockThreshold,
 } from "@google/generative-ai";
 
-const MODEL_NAME = "gemini-2.5-flash";
+//const MODEL_NAME = "gemini-2.5-flash";
+const MODEL_NAME = ["gemini-3.5-flash", "gemini-3.5-flash-lite"];
 const API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
 
 const genAI = new GoogleGenerativeAI(API_KEY);
